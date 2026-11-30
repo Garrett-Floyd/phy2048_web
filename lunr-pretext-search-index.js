@@ -28,20 +28,11 @@ var ptx_lunr_docs = [
   "body": " Algebra with Units  In school, you learned to how to combine and cancel when you multiply and divide variables, such as x, and y. But you might not know that units should be combined and\/or cancelled as well. Here are a couple of examples of how units should be combined or cancelled in some simple multiplications and divisions:  Example 1:   Example 2:   In college physics, you are expected to write your units throughout all steps of a problem, and to use that info to calculate what the units of the final answer are, in addition to the numerical digits of the final answer.  Watch from 2:50 to end of video   "
 },
 {
-  "id": "sec-geometry",
-  "level": "1",
-  "url": "sec-geometry.html",
-  "type": "Section",
-  "number": "1.3",
-  "title": "Geometry",
-  "body": " Geometry     Interior angles - In a triangle, the three interior angles always add to 180 degrees.    Supplementary angles - Angles on one side of a straight line always add to 180 degrees.    Vertically Opposite Angles - Angles on opposite sides of an intersection of two lines are equal.    Corresponding angles - If two parallel lines A and B are intersected by a third line C, then the top left, top right, bottom left, and bottom right angles of the intersection of A and C are equal to the top left, top right, bottom left, and bottom right of the intersection of B and C respectively.    Alternate Interior Angles - Assume two parallel lines A and B are intersected by a third line C. Then any interior angle (located between A and B) formed by the intersection of A and C is equal to the interior angle on the opposite side of the intersection of B and C.     "
-},
-{
   "id": "sec-trig",
   "level": "1",
   "url": "sec-trig.html",
   "type": "Section",
-  "number": "1.4",
+  "number": "1.3",
   "title": "Trigonometry",
   "body": " Trigonometry   The figure depicts a right triangle with the ninety degree angle in the bottom right side. The angle in the bottom left is labeled theta and the angle in the top right is unlabeled. The side running from the bottom left to the top right is labeled as the hypotenuse. The side running from the bottom left to the bottom right is labeled as adjacent, because it is adjacent to the angle theta. The side running from the bottom right to the top right is labeled as oppositie, because it is opposite to the angle theta.   A right triangle with one angle labeled theta, and the three sides labeled hypotenuse, opposite, and adjacent.    The function sine is defined as the function cosine is defined as and the function tangent is defined as To help rememeber this many people use the mnemonic phrase sohcahtoa (pronounced as \"soh-kah-toe-uh\").  "
 },
@@ -50,7 +41,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trig.html#fig-soa-cah-toa",
   "type": "Figure",
-  "number": "1.4.1",
+  "number": "1.3.1",
   "title": "",
   "body": " The figure depicts a right triangle with the ninety degree angle in the bottom right side. The angle in the bottom left is labeled theta and the angle in the top right is unlabeled. The side running from the bottom left to the top right is labeled as the hypotenuse. The side running from the bottom left to the bottom right is labeled as adjacent, because it is adjacent to the angle theta. The side running from the bottom right to the top right is labeled as oppositie, because it is opposite to the angle theta.   A right triangle with one angle labeled theta, and the three sides labeled hypotenuse, opposite, and adjacent.   "
 },
@@ -59,16 +50,16 @@ var ptx_lunr_docs = [
   "level": "1",
   "url": "sec-exercises-prereq-skills.html",
   "type": "Exercises",
-  "number": "1.5",
+  "number": "1.4",
   "title": "Chapter Exercises",
-  "body": " Chapter Exercises   Significant Figures    How many significant figures are in the number 0.0004?      A digital readout on a scale is showing a fluctuating reading, and you're trying to decide what to report on your piece of paper. The numbers flash before your eyes in the following random sequence:   1.053    1.059    1.041    1.050    1.047    1.051    1.048       Which decimal place is totally unknown due to the fluctuations?    Since we need to exclude the totally unknown digit from the significant figures, but keep the digit that we can reasonably well estimate, what is the reported value, to the correct number of significant figures?        If you do 1.0 + 1254.1, how many significant figures does the answer have, according to the rule for adding significant figures?      If you do , how many significant figures does the answer have,according to the rule for multiplying significant figures?      Unit Conversions    Convert 6.00 kilograms to grams. Show all the algebraic cancellations of intermediate units.      Convert 3.00 miles per hour to meters per second. Show all the algebraic cancellations of intermediate units.      Convert 5.00 meters pers second squared to miles per hour squared. Show all the algebraic cancellations of intermediate units.      Geometry    A right triangle has a hypotenuse of length 20 centimeters and another side of length 16 centimeters. Determine the third side of the triangle and the other two angles of the triangle. Don't forget units.       replacement_tag   replacement_tag     is a diagram containing right triangles that might appear in unit 2 of this course, when we will draw something called, “free-body diagrams”. If we assume is a symbolic given, compute , , , and in terms of (i.e., the answers must only contain numbers and the given symbol ). Then, if the triangle side lengths and are given, compute the lengths , , , and in terms of only , , and . Fully simplify your answers. Make sure to specify whether the angle units are degrees or radians.       replacement_tag   replacement_tag     is a diagram containing right triangles that might appear in unit 2 of this course, when we will draw something called, “free-body diagrams”. If we assume is given, compute , , , and in terms of . Then, if the triangle side lengths and are given, compute the lengths , , , and in terms of only , , and .       replacement_tag   replacement_tag     is a diagram containing right triangles that might appear in unit 2 of this course, when we will draw something called, “free-body diagrams”. Compute , , , , and . Then, if the triangle side length is given, compute the lengths and in terms of (i.e., the answer should be times some numerical value from your calculator, with proper significant figures):     "
+  "body": " Chapter Exercises   Significant Figures    How many significant figures are in the number 0.0004?      A digital readout on a scale is showing a fluctuating reading, and you're trying to decide what to report on your piece of paper. The numbers flash before your eyes in the following random sequence:   1.053    1.059    1.041    1.050    1.047    1.051    1.048       Which decimal place is totally unknown due to the fluctuations?    Since we need to exclude the totally unknown digit from the significant figures, but keep the digit that we can reasonably well estimate, what is the reported value, to the correct number of significant figures?        If you do 1.0 + 1254.1, how many significant figures does the answer have, according to the rule for adding significant figures?      If you do , how many significant figures does the answer have,according to the rule for multiplying significant figures?      Unit Conversions    Convert 6.00 kilograms to grams. Show all the algebraic cancellations of intermediate units.      Convert 3.00 miles per hour to meters per second. Show all the algebraic cancellations of intermediate units.      Convert 5.00 meters pers second squared to miles per hour squared. Show all the algebraic cancellations of intermediate units.      "
 },
 {
   "id": "sec-exercises-prereq-skills-2-2",
   "level": "2",
   "url": "sec-exercises-prereq-skills.html#sec-exercises-prereq-skills-2-2",
   "type": "Exercise",
-  "number": "1.5.1",
+  "number": "1.4.1",
   "title": "",
   "body": "  How many significant figures are in the number 0.0004?   "
 },
@@ -77,7 +68,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-exercises-prereq-skills.html#sec-exercises-prereq-skills-2-3",
   "type": "Exercise",
-  "number": "1.5.2",
+  "number": "1.4.2",
   "title": "",
   "body": "  A digital readout on a scale is showing a fluctuating reading, and you're trying to decide what to report on your piece of paper. The numbers flash before your eyes in the following random sequence:   1.053    1.059    1.041    1.050    1.047    1.051    1.048       Which decimal place is totally unknown due to the fluctuations?    Since we need to exclude the totally unknown digit from the significant figures, but keep the digit that we can reasonably well estimate, what is the reported value, to the correct number of significant figures?     "
 },
@@ -86,7 +77,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-exercises-prereq-skills.html#sec-exercises-prereq-skills-2-4",
   "type": "Exercise",
-  "number": "1.5.3",
+  "number": "1.4.3",
   "title": "",
   "body": "  If you do 1.0 + 1254.1, how many significant figures does the answer have, according to the rule for adding significant figures?   "
 },
@@ -95,7 +86,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-exercises-prereq-skills.html#sec-exercises-prereq-skills-2-5",
   "type": "Exercise",
-  "number": "1.5.4",
+  "number": "1.4.4",
   "title": "",
   "body": "  If you do , how many significant figures does the answer have,according to the rule for multiplying significant figures?   "
 },
@@ -104,7 +95,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-exercises-prereq-skills.html#sec-exercises-prereq-skills-3-2",
   "type": "Exercise",
-  "number": "1.5.5",
+  "number": "1.4.5",
   "title": "",
   "body": "  Convert 6.00 kilograms to grams. Show all the algebraic cancellations of intermediate units.   "
 },
@@ -113,7 +104,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-exercises-prereq-skills.html#sec-exercises-prereq-skills-3-3",
   "type": "Exercise",
-  "number": "1.5.6",
+  "number": "1.4.6",
   "title": "",
   "body": "  Convert 3.00 miles per hour to meters per second. Show all the algebraic cancellations of intermediate units.   "
 },
@@ -122,45 +113,9 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-exercises-prereq-skills.html#sec-exercises-prereq-skills-3-4",
   "type": "Exercise",
-  "number": "1.5.7",
+  "number": "1.4.7",
   "title": "",
   "body": "  Convert 5.00 meters pers second squared to miles per hour squared. Show all the algebraic cancellations of intermediate units.   "
-},
-{
-  "id": "sec-exercises-prereq-skills-4-2",
-  "level": "2",
-  "url": "sec-exercises-prereq-skills.html#sec-exercises-prereq-skills-4-2",
-  "type": "Exercise",
-  "number": "1.5.8",
-  "title": "",
-  "body": "  A right triangle has a hypotenuse of length 20 centimeters and another side of length 16 centimeters. Determine the third side of the triangle and the other two angles of the triangle. Don't forget units.   "
-},
-{
-  "id": "sec-exercises-prereq-skills-4-3",
-  "level": "2",
-  "url": "sec-exercises-prereq-skills.html#sec-exercises-prereq-skills-4-3",
-  "type": "Exercise",
-  "number": "1.5.9",
-  "title": "",
-  "body": "   replacement_tag   replacement_tag     is a diagram containing right triangles that might appear in unit 2 of this course, when we will draw something called, “free-body diagrams”. If we assume is a symbolic given, compute , , , and in terms of (i.e., the answers must only contain numbers and the given symbol ). Then, if the triangle side lengths and are given, compute the lengths , , , and in terms of only , , and . Fully simplify your answers. Make sure to specify whether the angle units are degrees or radians.   "
-},
-{
-  "id": "sec-exercises-prereq-skills-4-4",
-  "level": "2",
-  "url": "sec-exercises-prereq-skills.html#sec-exercises-prereq-skills-4-4",
-  "type": "Exercise",
-  "number": "1.5.10",
-  "title": "",
-  "body": "   replacement_tag   replacement_tag     is a diagram containing right triangles that might appear in unit 2 of this course, when we will draw something called, “free-body diagrams”. If we assume is given, compute , , , and in terms of . Then, if the triangle side lengths and are given, compute the lengths , , , and in terms of only , , and .   "
-},
-{
-  "id": "sec-exercises-prereq-skills-4-5",
-  "level": "2",
-  "url": "sec-exercises-prereq-skills.html#sec-exercises-prereq-skills-4-5",
-  "type": "Exercise",
-  "number": "1.5.11",
-  "title": "",
-  "body": "   replacement_tag   replacement_tag     is a diagram containing right triangles that might appear in unit 2 of this course, when we will draw something called, “free-body diagrams”. Compute , , , , and . Then, if the triangle side length is given, compute the lengths and in terms of (i.e., the answer should be times some numerical value from your calculator, with proper significant figures):   "
 },
 {
   "id": "sec-vectors",
@@ -1087,7 +1042,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "8.3",
   "title": "Relative Velocity",
-  "body": " Relative Velocity  we define the relative velocity as the change in relative position over time.   The diagram shows an x-y coordinate plane with the vertical axis extending upward from the origin and the horizontal axis extending to the right. Three points are plotted. Point A is located at the lower left near the origin, and represents observer A's location. Point B is located above and to the right of A. Point B represents the location of observer B. Point C is located farther up and to the right compared to the other two points and represents the location of object C. A vector extends from A to B, and is labeled . A second vector extends from B to C, and is labeled . A second vector extends from A to C, and is labeled .   Diagram showing locations of observers A, B, and C on an x-y coordinate plane with vectors between them.      Let be the velocity of observer in observer 's reference frame. Let be the velocity of the object in observer 's reference frame. Let be the velocity of the object in observer 's reference frame. Then     From we see that Then     Here's a question, what velocity (and acceleration) do observers ascribe to themselves? Observers really can be thought of as self centered.  Student's often find more intuitive for solving probelms when it's written in the form Written in this form says that the velocity of with respect to is equal to the velocity of with respect to plus the velocity of with respect to .  "
+  "body": " Relative Velocity  we define the relative velocity as the change in relative position over time.   The diagram shows an x-y coordinate plane with the vertical axis extending upward from the origin and the horizontal axis extending to the right. Three points are plotted. Point A is located at the lower left near the origin, and represents observer A's location. Point B is located above and to the right of A. Point B represents the location of observer B. Point C is located farther up and to the right compared to the other two points and represents the location of object C. A vector extends from A to B, and is labeled . A second vector extends from B to C, and is labeled . A second vector extends from A to C, and is labeled .   Diagram showing locations of observers A, B, and C on an x-y coordinate plane with vectors between them.      Let be the velocity of observer in observer 's reference frame. Let be the velocity of the object in observer 's reference frame. Let be the velocity of the object in observer 's reference frame. Then     From we see that Then     Here's a question, what velocity (and acceleration) do observers ascribe to themselves? Observers really can be thought of as self centered.  Student's often find more intuitive for solving problems when it's written in the form Written in this form says that the velocity of with respect to is equal to the velocity of with respect to plus the velocity of with respect to .  "
 },
 {
   "id": "fig-rel-velocity-diagram",
@@ -2887,7 +2842,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "18.1",
   "title": "Rotational Kinematics",
-  "body": " Rotational Kinematics   Imagine we have an object going around a circle which is centered on the z-axis.   The diagram shows an x-y coordinate system with horizontal and vertical axes marked by arrowheads. A circle is centered at the origin. A small black point representing the location of an object on the circle lies on the upper-right portion of the circle. An arc shaped vector just outside the circle indicates the object is traveling counter-clockwise along the circle. A straight radius line extends from the center of the circle to this point labeled for the radius of the circle. A curved arc near the center of the circle marks the angle between the positive -axis and the radius line. The point on the circle has a vertical line segment extending downward to the -axis. This forms a triangle with -axis and the radius line. The vertical line segment is labeled to indicate the coordinate of the object. the part of the triangle formed by the -axis is labeled to indicate the coordinate of the object.   Diagram of circular motion showing an x-y coordinate system, a circle of radius r, a point on the circle, and the symbolic polar and cartesian coordinates of the point.    This situation occurs frequently in physics. We will see that it's much easier to analyze the physics of this situation in polar coordinates than cartesian coordinates. For example lets ask a simple question, if at time , what distance has the object traveled by time ? This question would be a pain in cartesian coordinates. Let's us polar coordinates. From geometry the perimeter of a circle is , so if is such that the object has made one revolution around the circle then where is the distance traveled. What about a half or quater circle?   The image displays three geometric figures arranged horizontally: a full circle on the left, a semicircle in the center, and a quarter-circle arc on the right. Each figure has a radius of equal length, shown through consistent sizing across the shapes. In the center of each circular figure is a bold formula representing the arc length for that specific portion of a circle. The full circle on the left is paired with the formula . The semicircle in the center is paired with . The quarter-circle arc on the right is paired with . The formulas correspond directly to the amount of the circumference represented by each arc.   One full circle and two circular arcs labeled with arc-length formulas.    In general the distance traveled around the circle ( ) is where  must be in radians .    Angular Position, Velocity, and Acceleration  We can do kinematics with .    We define the z-component of the angular velocity as       Similarly we define the z-component of the angular acceleration as     We can obtain integral equations of motion by integrating and which gives and respectively.    Equations of Rotational Kinematics  Let's consider the special case that occurs when the z-component of the angular accleration is constant.    If is constant then     Evaluating equation with constant gives the desired result.    If the z-component of the angular acceleration is constant then by we have Rearranging, we get     Hopefully this should look familiar. is just with all the linear kinematic variables replaced with their angular versions. Even the proofs are the same if you replace the linear kinematic variables with the angular versions. This logic extends to the other theorems in as well. We list the remaining rotational kinematic equations below but omit the proofs since they are entirely similar to the linear versions.    If is constant then       If is constant then       If is constant then       If is constant then      "
+  "body": " Rotational Kinematics   Imagine we have an object going around a circle which is centered on the z-axis.   The diagram shows an x-y coordinate system with horizontal and vertical axes marked by arrowheads. A circle is centered at the origin. A small black point representing the location of an object on the circle lies on the upper-right portion of the circle. An arc shaped vector just outside the circle indicates the object is traveling counter-clockwise along the circle. A straight radius line extends from the center of the circle to this point labeled for the radius of the circle. A curved arc near the center of the circle marks the angle between the positive -axis and the radius line. The point on the circle has a vertical line segment extending downward to the -axis. This forms a triangle with -axis and the radius line. The vertical line segment is labeled to indicate the coordinate of the object. the part of the triangle formed by the -axis is labeled to indicate the coordinate of the object.   Diagram of circular motion showing an x-y coordinate system, a circle of radius r, a point on the circle, and the symbolic polar and cartesian coordinates of the point.    This situation occurs frequently in physics. We will see that it's much easier to analyze the physics of this situation in polar coordinates than cartesian coordinates. For example lets ask a simple question, if at time , what distance has the object traveled by time ? This question would be a pain in cartesian coordinates. Let's us polar coordinates. From geometry the perimeter of a circle is , so if is such that the object has made one revolution around the circle then where is the distance traveled. What about a half or quater circle?   The image displays three geometric figures arranged horizontally: a full circle on the left, a semicircle in the center, and a quarter-circle arc on the right. Each figure has a radius of equal length, shown through consistent sizing across the shapes. In the center of each circular figure is a bold formula representing the arc length for that specific portion of a circle. The full circle on the left is paired with the formula . The semicircle in the center is paired with . The quarter-circle arc on the right is paired with . The formulas correspond directly to the amount of the circumference represented by each arc.   One full circle and two circular arcs labeled with arc-length formulas.    In general the distance traveled around the circle ( ) is where  must be in radians .    Angular Position, Velocity, and Acceleration  We can do kinematics with .    We define the z-component of the angular velocity as       Similarly we define the z-component of the angular acceleration as     We can obtain integral equations of motion by integrating and which gives and respectively.    Angular Position, Velocity, and Acceleration  We can do kinematics with .    We define the z-component of the average angular velocity as       Similarly we can define the z-component of the average angular acceleration as.       Equations of Rotational Kinematics  Let's consider the special case that occurs when the z-component of the angular acceleration is constant.    If is constant then     Evaluating equation with constant gives the desired result.    If the z-component of the angular acceleration is constant then by we have Rearranging, we get     Hopefully this should look familiar. is just with all the linear kinematic variables replaced with their angular versions. Even the proofs are the same if you replace the linear kinematic variables with the angular versions. This logic extends to the other theorems in as well. We list the remaining rotational kinematic equations below but omit the proofs since they are entirely similar to the linear versions.    If is constant then       If is constant then       If is constant then       If is constant then      "
 },
 {
   "id": "fig-circ-motion-1",
@@ -2926,11 +2881,29 @@ var ptx_lunr_docs = [
   "body": "  Similarly we define the z-component of the angular acceleration as    "
 },
 {
+  "id": "def-avg-ang-vel-z",
+  "level": "2",
+  "url": "sec-rot-kin.html#def-avg-ang-vel-z",
+  "type": "Definition",
+  "number": "18.1.5",
+  "title": "",
+  "body": "  We define the z-component of the average angular velocity as    "
+},
+{
+  "id": "def-avg-ang-acc-z",
+  "level": "2",
+  "url": "sec-rot-kin.html#def-avg-ang-acc-z",
+  "type": "Definition",
+  "number": "18.1.6",
+  "title": "",
+  "body": "  Similarly we can define the z-component of the average angular acceleration as.    "
+},
+{
   "id": "thm-const-alpha-1",
   "level": "2",
   "url": "sec-rot-kin.html#thm-const-alpha-1",
   "type": "Theorem",
-  "number": "18.1.5",
+  "number": "18.1.7",
   "title": "",
   "body": "  If is constant then     Evaluating equation with constant gives the desired result.    If the z-component of the angular acceleration is constant then by we have Rearranging, we get    "
 },
@@ -2939,7 +2912,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-rot-kin.html#thm-const-alpha-2",
   "type": "Theorem",
-  "number": "18.1.6",
+  "number": "18.1.8",
   "title": "",
   "body": "  If is constant then    "
 },
@@ -2948,7 +2921,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-rot-kin.html#thm-const-alpha-3",
   "type": "Theorem",
-  "number": "18.1.7",
+  "number": "18.1.9",
   "title": "",
   "body": "  If is constant then    "
 },
@@ -2957,7 +2930,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-rot-kin.html#thm-const-alpha-4",
   "type": "Theorem",
-  "number": "18.1.8",
+  "number": "18.1.10",
   "title": "",
   "body": "  If is constant then    "
 },
@@ -2966,7 +2939,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-rot-kin.html#thm-const-alpha-5",
   "type": "Theorem",
-  "number": "18.1.9",
+  "number": "18.1.11",
   "title": "",
   "body": "  If is constant then    "
 },
